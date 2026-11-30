@@ -150,3 +150,4 @@ mvn exec:java
 | 2026-11-24 | Meeting Rooms II | Intervals, Sweep Line |
 | 2026-11-25 | Implement Trie (Prefix Tree) | Trie |
 | 2026-11-27 | Design Add and Search Words Data Structure | Trie |
+| 2026-11-30 | Map Sum Pairs | Trie |
