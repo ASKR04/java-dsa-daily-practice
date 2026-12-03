@@ -153,3 +153,4 @@ mvn exec:java
 | 2026-11-30 | Map Sum Pairs | Trie |
 | 2026-11-30 | Word Search II | Trie, Backtracking |
 | 2026-12-02 | Number of 1 Bits | Bit Manipulation |
+| 2026-12-03 | Counting Bits | Bit Manipulation, Dynamic Programming |
