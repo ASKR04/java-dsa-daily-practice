@@ -156,3 +156,4 @@ mvn exec:java
 | 2026-12-03 | Counting Bits | Bit Manipulation, Dynamic Programming |
 | 2026-12-04 | Single Number | Bit Manipulation |
 | 2026-12-07 | Reverse Bits | Bit Manipulation |
+| 2026-12-08 | Sum of Two Integers | Bit Manipulation |
