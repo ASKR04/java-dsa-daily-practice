@@ -158,3 +158,4 @@ mvn exec:java
 | 2026-12-07 | Reverse Bits | Bit Manipulation |
 | 2026-12-08 | Sum of Two Integers | Bit Manipulation |
 | 2026-12-08 | Rotate Image | Matrix |
+| 2026-12-09 | Spiral Matrix | Matrix |
