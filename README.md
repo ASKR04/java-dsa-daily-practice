@@ -160,3 +160,4 @@ mvn exec:java
 | 2026-12-08 | Rotate Image | Matrix |
 | 2026-12-09 | Spiral Matrix | Matrix |
 | 2026-12-09 | Set Matrix Zeroes | Matrix |
+| 2026-12-10 | Happy Number | Math, Cycle Detection |
