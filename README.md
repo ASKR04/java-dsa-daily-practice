@@ -161,3 +161,4 @@ mvn exec:java
 | 2026-12-09 | Spiral Matrix | Matrix |
 | 2026-12-09 | Set Matrix Zeroes | Matrix |
 | 2026-12-10 | Happy Number | Math, Cycle Detection |
+| 2026-12-10 | Pow(x, n) | Math |
