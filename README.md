@@ -163,3 +163,4 @@ mvn exec:java
 | 2026-12-10 | Happy Number | Math, Cycle Detection |
 | 2026-12-10 | Pow(x, n) | Math |
 | 2026-12-11 | Multiply Strings | Math, Strings |
+| 2026-12-12 | Subarray Sum Equals K | Prefix Sum, Hash Map |
