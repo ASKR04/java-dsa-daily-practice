@@ -165,3 +165,4 @@ mvn exec:java
 | 2026-12-11 | Multiply Strings | Math, Strings |
 | 2026-12-12 | Subarray Sum Equals K | Prefix Sum, Hash Map |
 | 2026-12-14 | Contiguous Array | Prefix Sum, Hash Map |
+| 2026-12-18 | Range Sum Query - Mutable | Fenwick Tree, Prefix Sum |
