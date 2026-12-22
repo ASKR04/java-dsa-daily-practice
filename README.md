@@ -167,3 +167,4 @@ mvn exec:java
 | 2026-12-14 | Contiguous Array | Prefix Sum, Hash Map |
 | 2026-12-18 | Range Sum Query - Mutable | Fenwick Tree, Prefix Sum |
 | 2026-12-21 | Range Minimum Query - Mutable | Segment Tree |
+| 2026-12-21 | Count of Smaller Numbers After Self | Fenwick Tree, Sorting |
