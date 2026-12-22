@@ -168,3 +168,4 @@ mvn exec:java
 | 2026-12-18 | Range Sum Query - Mutable | Fenwick Tree, Prefix Sum |
 | 2026-12-21 | Range Minimum Query - Mutable | Segment Tree |
 | 2026-12-21 | Count of Smaller Numbers After Self | Fenwick Tree, Sorting |
+| 2026-12-22 | LRU Cache | Design, Hash Map, Doubly Linked List |
