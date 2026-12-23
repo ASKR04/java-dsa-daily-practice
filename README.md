@@ -170,3 +170,4 @@ mvn exec:java
 | 2026-12-21 | Count of Smaller Numbers After Self | Fenwick Tree, Sorting |
 | 2026-12-22 | LRU Cache | Design, Hash Map, Doubly Linked List |
 | 2026-12-22 | LFU Cache | Design, Hash Map |
+| 2026-12-23 | Insert Delete GetRandom O(1) | Design, Hash Map, Array |
