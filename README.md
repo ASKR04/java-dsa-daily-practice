@@ -172,3 +172,4 @@ mvn exec:java
 | 2026-12-22 | LFU Cache | Design, Hash Map |
 | 2026-12-23 | Insert Delete GetRandom O(1) | Design, Hash Map, Array |
 | 2026-12-24 | Time Based Key-Value Store | Design, Hash Map, Balanced Tree |
+| 2026-12-24 | Snapshot Array | Design, Binary Search |
